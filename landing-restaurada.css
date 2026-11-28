@@ -10,3 +10,6 @@ body{background:#fff;color:var(--ink)}.hero h1{color:#fff}.hero p{color:#e4efff}
 footer.wrap{padding-block:32px;color:#0a2145}.brand small{color:#405a7b}.brand b{color:#0965e9}.header-row .brand-name{color:#0a2145}.header-row nav{color:#405a7b}
 @media(max-width:800px){.example-grid,.pricing-grid,.individual-app-grid,.addon-grid,.fleet-box,.faq-grid{grid-template-columns:1fr;gap:28px}.extra-grid{grid-template-columns:1fr 1fr}.section{padding:40px 0}.app-capture{max-width:340px}.fleet-box{padding:24px}.hero-phone{max-width:330px}}
 @media(max-width:420px){.extra-grid{grid-template-columns:1fr}.tabs{flex-wrap:wrap}.price-card{padding:24px}.wrap{width:calc(100% - 32px)}.hero h1{font-size:33px}.button{white-space:normal;text-align:center}footer.wrap{flex-wrap:wrap}.hero-phone{max-width:280px}}
+
+/* Contraste dos planos sobre o fundo claro. */
+.pricing{color:#0a2145}.pricing h2,.pricing .steps strong{color:#0a2145}.pricing .eyebrow{color:#0965e9}.pricing .description,.pricing .steps p{color:#405a7b}.pricing .steps span{color:#0965e9;border-color:#cbdcef}
