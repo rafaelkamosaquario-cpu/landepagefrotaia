@@ -13,3 +13,6 @@ footer.wrap{padding-block:32px;color:#0a2145}.brand small{color:#405a7b}.brand b
 
 /* Contraste dos planos sobre o fundo claro. */
 .pricing{color:#0a2145}.pricing h2,.pricing .steps strong{color:#0a2145}.pricing .eyebrow{color:#0965e9}.pricing .description,.pricing .steps p{color:#405a7b}.pricing .steps span{color:#0965e9;border-color:#cbdcef}
+
+/* Pix mensal avulso (Individual) — CTA secundário, menos ênfase que o checkout principal. */
+.button.secondary{background:#fff;color:#0965e9;border:1px solid #0965e9;box-shadow:none;margin-top:10px}.button.secondary:hover{background:#eef6ff}
